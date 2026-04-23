@@ -83,6 +83,4 @@
             maxWeight = maxWeight * 1.10;
         }
     }
-
-
 }
